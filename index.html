@@ -6,111 +6,136 @@
 <meta name="google" content="notranslate">
 <title>Abu Saud | Web Developer</title>
 <style>
-:root{--bg:#ffffff;--text:#111827;--main:#2563eb;--second:#06b6d4;--card:#eff6ff}
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;scroll-behavior:smooth}
-body{background:var(--bg);color:var(--text);transition:.4s}
-header{display:flex;justify-content:space-between;align-items:center;padding:20px 8%;flex-wrap:wrap;gap:15px}
-.logo{font-size:26px;font-weight:bold}
-.logo span{color:var(--main)}
-.themes{display:flex;gap:10px}
-.themes button{width:34px;height:34px;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.3);cursor:pointer}
-.hero{text-align:center;padding:70px 8%}
-.avatar{width:130px;height:130px;margin:auto;border-radius:50%;background:linear-gradient(135deg,var(--main),var(--second));color:#fff;display:flex;align-items:center;justify-content:center;font-size:55px;font-weight:bold;box-shadow:0 15px 35px rgba(0,0,0,.25)}
-.hero h1{font-size:48px;margin:25px 0 10px}
-.hero h1 span{color:var(--main)}
-.hero h2{color:var(--main);margin-bottom:18px}
-.hero p{max-width:550px;margin:auto;line-height:1.7;opacity:.8}
-.btn{display:inline-flex;align-items:center;gap:10px;margin:28px 6px 0;background:linear-gradient(135deg,var(--main),var(--second));color:#fff;padding:15px 32px;border-radius:30px;text-decoration:none;font-weight:bold}
-.btn svg{width:24px;height:24px;fill:#fff}
-.btn.wa{background:#25D366}
-.btn.fb{background:#1877F2}
-section{padding:55px 8%}
-section h2{text-align:center;font-size:34px;margin-bottom:35px}
-section h2 span{color:var(--main)}
-.skills{display:flex;justify-content:center;gap:15px;flex-wrap:wrap}
-.skills div{background:var(--card);color:var(--text);padding:16px 24px;border-radius:15px;font-weight:bold}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
-.card{background:var(--card);border-radius:20px;overflow:hidden;transition:.3s}
-.card:hover{transform:translateY(-8px)}
-.card img{width:100%;height:190px;object-fit:cover}
-.card div{padding:22px}
-.card p{margin:12px 0 18px;line-height:1.6;opacity:.8}
-.card a{color:var(--main);font-weight:bold;text-decoration:none}
-.contact{text-align:center}
-footer{text-align:center;padding:30px;opacity:.7}
-@media(max-width:600px){.hero h1{font-size:38px}}
+body{background:#0a0a0a;color:#fff;padding-bottom:75px}
+header{display:flex;justify-content:space-between;align-items:center;padding:16px 5%}
+.logo{display:flex;align-items:center;gap:10px;font-weight:bold;font-size:19px}
+.logo b{background:#facc15;color:#000;width:42px;height:42px;border-radius:11px;display:flex;align-items:center;justify-content:center}
+.logo span{color:#facc15}
+nav{display:flex;gap:18px;color:#ccc;font-size:14px}
+nav a{color:#ccc;text-decoration:none}
+.wa-top{background:#25D366;color:#fff;padding:10px 16px;border-radius:25px;text-decoration:none;font-weight:bold;font-size:14px}
+.hero{padding:25px 5%;display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:center}
+.badge{display:inline-block;border:1px solid #facc15;color:#facc15;padding:6px 12px;border-radius:20px;font-size:12px;margin-bottom:14px}
+.hero h1{font-size:44px;line-height:1.08}
+.hero h1 span{color:#facc15}
+.hero p{color:#bbb;line-height:1.65;margin:15px 0 20px;font-size:15px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:30px;text-decoration:none;font-weight:bold;margin:0 6px 10px 0;font-size:14px}
+.btn svg{width:20px;height:20px;fill:#fff}
+.yellow{background:#facc15;color:#000}
+.outline{border:1px solid #444;color:#fff}
+.photo{border-radius:22px;overflow:hidden;border:1px solid #333;position:relative}
+.photo img{width:100%;height:360px;object-fit:cover;display:block}
+.photo div{position:absolute;left:0;right:0;bottom:0;padding:35px 16px 14px;background:linear-gradient(transparent,#000)}
+.photo small{color:#facc15;letter-spacing:2px;font-size:11px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:15px 5% 30px;text-align:center}
+.stats div{background:#151515;border:1px solid #262626;border-radius:16px;padding:20px 4px}
+.stats h3{color:#facc15;font-size:26px}
+.stats p{color:#999;font-size:12px;margin-top:4px}
+section{padding:35px 5%}
+section h2{font-size:32px;margin-bottom:6px}
+section h2 span{color:#facc15}
+.sub{color:#999;margin-bottom:25px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.card{background:#151515;border:1px solid #262626;border-radius:20px;overflow:hidden}
+.card img{width:100%;height:175px;object-fit:cover}
+.card div{padding:19px}
+.card p{color:#aaa;line-height:1.6;margin:9px 0 15px}
+.card a{color:#facc15;font-weight:bold;text-decoration:none}
+.service{padding:24px}
+.service i{font-style:normal;font-size:32px}
+.contact{text-align:center;background:#151515;margin:15px 5% 35px;border-radius:25px}
+.fb{background:#1877F2;color:#fff}
+.wa{background:#25D366;color:#fff}
+footer{text-align:center;color:#777;padding:22px}
+.bottom{position:fixed;left:0;right:0;bottom:0;background:#111;border-top:1px solid #262626;display:flex;justify-content:space-around;padding:11px 0;font-size:12px;z-index:20}
+.bottom a{color:#bbb;text-decoration:none;text-align:center}
+.bottom a:first-child{color:#facc15}
+@media(max-width:700px){
+nav{display:none}
+.hero h1{font-size:34px}
+.hero p{font-size:13px}
+.photo img{height:300px}
+.btn{padding:11px 16px;font-size:13px}
+}
 </style>
 </head>
 <body>
 
 <header>
-<div class="logo">Abu <span>Saud</span></div>
-<div class="themes">
-<button style="background:#2563eb" onclick="theme('#ffffff','#111827','#2563eb','#06b6d4','#eff6ff')"></button>
-<button style="background:#facc15" onclick="theme('#111111','#ffffff','#facc15','#eab308','#222222')"></button>
-<button style="background:#f97316" onclick="theme('#ffffff','#111827','#f97316','#fb923c','#fff7ed')"></button>
-<button style="background:#a855f7" onclick="theme('#ffffff','#111827','#a855f7','#ec4899','#faf5ff')"></button>
-<button style="background:#0f172a" onclick="theme('#0f172a','#ffffff','#06b6d4','#2563eb','#1e293b')"></button>
-</div>
+<div class="logo"><b>AS</b><div>Abu <span>Saud</span></div></div>
+<nav><a href="#">Home</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<a class="wa-top" href="https://wa.me/249902856341">WhatsApp</a>
 </header>
 
 <div class="hero">
-<div class="avatar">A</div>
-<h1>Hi, I'm <span>Abu Saud</span> 👋</h1>
-<h2>Web Developer</h2>
-<p>I build beautiful, fast and modern websites for restaurants, clinics and businesses. Pick your favourite colour above and watch the whole website change!</p>
-<a class="btn" href="#projects">View My Work ↓</a>
+<div>
+<div class="badge">● Available for work</div>
+<h1>Hi, I'm<br><span>Abu Saud</span></h1>
+<p>I build modern, fast and beautiful websites for restaurants, clinics and businesses.</p>
+<a class="btn yellow" href="#projects">View My Work →</a>
+<a class="btn outline" href="#contact">Contact Me</a>
+</div>
+<div class="photo">
+<img src="https://images.unsplash.com/photo-1531384441138-2736e62e0919?w=800">
+<div><h3>Abu Saud</h3><small>WEB DEVELOPER</small></div>
+</div>
 </div>
 
-<section>
-<h2>My <span>Skills</span></h2>
-<div class="skills">
-<div>🌐 HTML</div><div>🎨 CSS</div><div>⚡ JavaScript</div>
-<div>📱 Responsive Design</div><div>🐙 GitHub</div>
+<div class="stats">
+<div><h3>3+</h3><p>Projects Done</p></div>
+<div><h3>5</h3><p>Colour Themes</p></div>
+<div><h3>100%</h3><p>Mobile Friendly</p></div>
+</div>
+
+<section id="services">
+<h2>My <span>Services</span></h2>
+<p class="sub">What I can build for your business</p>
+<div class="cards">
+<div class="card service"><i>🌐</i><h3>Business Websites</h3><p>Modern websites for shops, companies and services.</p></div>
+<div class="card service"><i>🍽️</i><h3>Restaurant Websites</h3><p>Menus, photos, reservations and WhatsApp ordering.</p></div>
+<div class="card service"><i>🦷</i><h3>Clinic Websites</h3><p>Services, doctors and easy appointment booking.</p></div>
+<div class="card service"><i>📱</i><h3>Mobile Friendly</h3><p>Your website looks perfect on every phone.</p></div>
 </div>
 </section>
 
 <section id="projects">
-<h2>My <span>Projects</span></h2>
+<h2>Featured <span>Projects</span></h2>
+<p class="sub">Real websites I built and published</p>
 <div class="cards">
 <div class="card">
 <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800">
-<div><h3>🍋 Little Lemon Restaurant</h3>
-<p>A Mediterranean restaurant website with a full menu, testimonials, dark mode and table reservations.</p>
+<div><h3>🍋 Little Lemon</h3><p>Mediterranean restaurant with menu and reservations.</p>
 <a href="https://abdoxx970-create.github.io/little-lemon/" target="_blank">Visit Website →</a></div>
 </div>
 <div class="card">
 <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800">
-<div><h3>🦷 Al Ibtisama Dental Clinic</h3>
-<p>A dental clinic website with services, doctors and appointment booking.</p>
+<div><h3>🦷 Al Ibtisama Clinic</h3><p>Dental clinic with services and booking.</p>
 <a href="https://abdoxx970-create.github.io/al-ibtisama/" target="_blank">Visit Website →</a></div>
 </div>
 <div class="card">
 <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800">
-<div><h3>💻 This Portfolio</h3>
-<p>My personal portfolio website with 5 colour themes that change the whole design instantly.</p>
+<div><h3>💻 My Portfolio</h3><p>My personal website, the one you are visiting now.</p>
 <a href="#">You are here 😎</a></div>
 </div>
 </div>
 </section>
 
-<section class="contact">
+<section class="contact" id="contact">
 <h2>Let's <span>Work Together</span></h2>
-<p>Do you need a website for your business?</p>
+<p class="sub">Do you need a website for your business?</p>
 <a class="btn wa" href="https://wa.me/249902856341?text=Hi%20Abu%20Saud%2C%20I%20need%20a%20website" target="_blank"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4M12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.8 9.8 0 1 1 8.3 4.6m0-21.6C5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6A11.8 11.8 0 0 0 12 23.8c6.5 0 11.8-5.3 11.8-11.8S18.5.2 12 .2"/></svg>WhatsApp Me</a>
 <a class="btn fb" href="https://www.facebook.com/100037105291320" target="_blank"><svg viewBox="0 0 24 24"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4h-3v-3.5h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12"/></svg>Facebook</a>
 </section>
 
 <footer>© 2027 Abu Saud. Built with ❤️</footer>
 
-<script>
-function theme(bg,text,main,second,card){
-let r=document.documentElement.style;
-r.setProperty('--bg',bg);r.setProperty('--text',text);
-r.setProperty('--main',main);r.setProperty('--second',second);
-r.setProperty('--card',card);
-}
-</script>
+<div class="bottom">
+<a href="#">🏠<br>Home</a>
+<a href="#services">🛠️<br>Services</a>
+<a href="#projects">💼<br>Projects</a>
+<a href="#contact">✉️<br>Contact</a>
+</div>
 
 </body>
 </html>
