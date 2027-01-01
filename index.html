@@ -44,6 +44,15 @@ section h2 span{color:#facc15}
 .card a{color:#facc15;font-weight:bold;text-decoration:none}
 .service{padding:24px}
 .service i{font-style:normal;font-size:32px}
+.price-card{padding:26px;text-align:center;position:relative}
+.price-card h3{font-size:20px}
+.price{font-size:34px;font-weight:bold;color:#facc15;margin:14px 0 4px}
+.price small{font-size:13px;color:#999}
+.price-card ul{list-style:none;text-align:left;margin:18px 0;color:#bbb;line-height:2}
+.popular{border:2px solid #facc15}
+.popular em{position:absolute;top:14px;right:14px;background:#facc15;color:#000;font-style:normal;font-size:11px;font-weight:bold;padding:5px 10px;border-radius:15px}
+.order{display:block;background:#facc15;color:#000!important;padding:13px;border-radius:25px}
+.order.out{background:transparent;border:1px solid #444;color:#fff!important}
 .contact{text-align:center;background:#151515;margin:15px 5% 35px;border-radius:25px}
 .fb{background:#1877F2;color:#fff}
 .wa{background:#25D366;color:#fff}
@@ -67,7 +76,7 @@ nav{display:none}
 
 <header>
 <div class="logo"><b>AS</b><div>Abu <span>Saud</span></div></div>
-<nav><a href="#">Home</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+<nav><a href="#">Home</a><a href="#services">Services</a><a href="#projects">Projects</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></nav>
 <a class="wa-top" href="https://wa.me/249902856341">WhatsApp</a>
 </header>
 
@@ -124,6 +133,48 @@ nav{display:none}
 </div>
 </section>
 
+<section id="pricing">
+<h2>My <span>Pricing</span></h2>
+<p class="sub">Simple prices, no surprises</p>
+<div class="cards">
+<div class="card price-card">
+<h3>Basic</h3>
+<div class="price">40,000 <small>SDG</small></div>
+<ul>
+<li>✅ One page website</li>
+<li>✅ Mobile friendly</li>
+<li>✅ WhatsApp button</li>
+<li>✅ Ready in 2 days</li>
+</ul>
+<a class="order out" href="https://wa.me/249902856341?text=Hi%20Abu%20Saud%2C%20I%20want%20the%20Basic%20package" target="_blank">Order Now</a>
+</div>
+<div class="card price-card popular">
+<em>MOST POPULAR</em>
+<h3>Business</h3>
+<div class="price">80,000 <small>SDG</small></div>
+<ul>
+<li>✅ Up to 5 sections</li>
+<li>✅ Photos and gallery</li>
+<li>✅ WhatsApp ordering</li>
+<li>✅ Google Maps</li>
+<li>✅ Ready in 4 days</li>
+</ul>
+<a class="order" href="https://wa.me/249902856341?text=Hi%20Abu%20Saud%2C%20I%20want%20the%20Business%20package" target="_blank">Order Now</a>
+</div>
+<div class="card price-card">
+<h3>Premium</h3>
+<div class="price">120,000 <small>SDG</small></div>
+<ul>
+<li>✅ Everything in Business</li>
+<li>✅ Booking system</li>
+<li>✅ Colour themes</li>
+<li>✅ 1 month support</li>
+</ul>
+<a class="order out" href="https://wa.me/249902856341?text=Hi%20Abu%20Saud%2C%20I%20want%20the%20Premium%20package" target="_blank">Order Now</a>
+</div>
+</div>
+</section>
+
 <section class="contact" id="contact">
 <h2>Let's <span>Work Together</span></h2>
 <p class="sub">Do you need a website for your business?</p>
@@ -137,6 +188,7 @@ nav{display:none}
 <a href="#">🏠<br>Home</a>
 <a href="#services">🛠️<br>Services</a>
 <a href="#projects">💼<br>Projects</a>
+<a href="#pricing">💰<br>Pricing</a>
 <a href="#contact">✉️<br>Contact</a>
 </div>
 
