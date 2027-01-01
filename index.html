@@ -20,7 +20,10 @@ header{display:flex;justify-content:space-between;align-items:center;padding:20p
 .hero h1 span{color:var(--main)}
 .hero h2{color:var(--main);margin-bottom:18px}
 .hero p{max-width:550px;margin:auto;line-height:1.7;opacity:.8}
-.btn{display:inline-block;margin:28px 6px 0;background:linear-gradient(135deg,var(--main),var(--second));color:#fff;padding:15px 32px;border-radius:30px;text-decoration:none;font-weight:bold}
+.btn{display:inline-flex;align-items:center;gap:10px;margin:28px 6px 0;background:linear-gradient(135deg,var(--main),var(--second));color:#fff;padding:15px 32px;border-radius:30px;text-decoration:none;font-weight:bold}
+.btn svg{width:24px;height:24px;fill:#fff}
+.btn.wa{background:#25D366}
+.btn.fb{background:#1877F2}
 section{padding:55px 8%}
 section h2{text-align:center;font-size:34px;margin-bottom:35px}
 section h2 span{color:var(--main)}
@@ -43,11 +46,11 @@ footer{text-align:center;padding:30px;opacity:.7}
 <header>
 <div class="logo">Abu <span>Saud</span></div>
 <div class="themes">
-<button title="Blue" style="background:#2563eb" onclick="theme('#ffffff','#111827','#2563eb','#06b6d4','#eff6ff')"></button>
-<button title="Yellow" style="background:#facc15" onclick="theme('#111111','#ffffff','#facc15','#eab308','#222222')"></button>
-<button title="Orange" style="background:#f97316" onclick="theme('#ffffff','#111827','#f97316','#fb923c','#fff7ed')"></button>
-<button title="Purple" style="background:#a855f7" onclick="theme('#ffffff','#111827','#a855f7','#ec4899','#faf5ff')"></button>
-<button title="Navy" style="background:#0f172a" onclick="theme('#0f172a','#ffffff','#06b6d4','#2563eb','#1e293b')"></button>
+<button style="background:#2563eb" onclick="theme('#ffffff','#111827','#2563eb','#06b6d4','#eff6ff')"></button>
+<button style="background:#facc15" onclick="theme('#111111','#ffffff','#facc15','#eab308','#222222')"></button>
+<button style="background:#f97316" onclick="theme('#ffffff','#111827','#f97316','#fb923c','#fff7ed')"></button>
+<button style="background:#a855f7" onclick="theme('#ffffff','#111827','#a855f7','#ec4899','#faf5ff')"></button>
+<button style="background:#0f172a" onclick="theme('#0f172a','#ffffff','#06b6d4','#2563eb','#1e293b')"></button>
 </div>
 </header>
 
@@ -94,8 +97,8 @@ footer{text-align:center;padding:30px;opacity:.7}
 <section class="contact">
 <h2>Let's <span>Work Together</span></h2>
 <p>Do you need a website for your business?</p>
-<a class="btn" href="https://wa.me/249902856341?text=Hi%20Abu%20Saud%2C%20I%20need%20a%20website" target="_blank">💬 WhatsApp Me</a>
-<a class="btn" href="https://www.facebook.com/100037105291320" target="_blank">📘 Facebook</a>
+<a class="btn wa" href="https://wa.me/249902856341?text=Hi%20Abu%20Saud%2C%20I%20need%20a%20website" target="_blank"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-1-2.3c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.2-.3-.3-.6-.4M12 21.8a9.8 9.8 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4a9.8 9.8 0 1 1 8.3 4.6m0-21.6C5.5.2.2 5.5.2 12c0 2.1.5 4.1 1.6 5.9L.1 24l6.3-1.6A11.8 11.8 0 0 0 12 23.8c6.5 0 11.8-5.3 11.8-11.8S18.5.2 12 .2"/></svg>WhatsApp Me</a>
+<a class="btn fb" href="https://www.facebook.com/100037105291320" target="_blank"><svg viewBox="0 0 24 24"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4h-3v-3.5h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12"/></svg>Facebook</a>
 </section>
 
 <footer>© 2027 Abu Saud. Built with ❤️</footer>
@@ -103,10 +106,8 @@ footer{text-align:center;padding:30px;opacity:.7}
 <script>
 function theme(bg,text,main,second,card){
 let r=document.documentElement.style;
-r.setProperty('--bg',bg);
-r.setProperty('--text',text);
-r.setProperty('--main',main);
-r.setProperty('--second',second);
+r.setProperty('--bg',bg);r.setProperty('--text',text);
+r.setProperty('--main',main);r.setProperty('--second',second);
 r.setProperty('--card',card);
 }
 </script>
