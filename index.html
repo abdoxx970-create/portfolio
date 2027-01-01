@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abu Saud | Web Developer</title>
+<style>
+:root{--bg:#ffffff;--text:#111827;--main:#2563eb;--second:#06b6d4;--card:#eff6ff}
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);transition:.4s}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 8%;flex-wrap:wrap;gap:15px}
+.logo{font-size:26px;font-weight:bold}
+.logo span{color:var(--main)}
+.themes{display:flex;gap:10px}
+.themes button{width:34px;height:34px;border-radius:50%;border:3px solid #fff;box-shadow:0 2px 8px rgba(0,0,0,.3);cursor:pointer}
+.hero{text-align:center;padding:70px 8%}
+.avatar{width:130px;height:130px;margin:auto;border-radius:50%;background:linear-gradient(135deg,var(--main),var(--second));color:#fff;display:flex;align-items:center;justify-content:center;font-size:55px;font-weight:bold;box-shadow:0 15px 35px rgba(0,0,0,.25)}
+.hero h1{font-size:48px;margin:25px 0 10px}
+.hero h1 span{color:var(--main)}
+.hero h2{color:var(--main);margin-bottom:18px}
+.hero p{max-width:550px;margin:auto;line-height:1.7;opacity:.8}
+.btn{display:inline-block;margin-top:28px;background:linear-gradient(135deg,var(--main),var(--second));color:#fff;padding:15px 32px;border-radius:30px;text-decoration:none;font-weight:bold}
+section{padding:55px 8%}
+section h2{text-align:center;font-size:34px;margin-bottom:35px}
+section h2 span{color:var(--main)}
+.skills{display:flex;justify-content:center;gap:15px;flex-wrap:wrap}
+.skills div{background:var(--card);color:var(--text);padding:16px 24px;border-radius:15px;font-weight:bold}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px}
+.card{background:var(--card);border-radius:20px;overflow:hidden;transition:.3s}
+.card:hover{transform:translateY(-8px)}
+.card img{width:100%;height:190px;object-fit:cover}
+.card div{padding:22px}
+.card p{margin:12px 0 18px;line-height:1.6;opacity:.8}
+.card a{color:var(--main);font-weight:bold;text-decoration:none}
+.contact{text-align:center}
+footer{text-align:center;padding:30px;opacity:.7}
+@media(max-width:600px){.hero h1{font-size:38px}}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Abu <span>Saud</span></div>
+<div class="themes">
+<button title="Blue" style="background:#2563eb" onclick="theme('#ffffff','#111827','#2563eb','#06b6d4','#eff6ff')"></button>
+<button title="Yellow" style="background:#facc15" onclick="theme('#111111','#ffffff','#facc15','#eab308','#222222')"></button>
+<button title="Orange" style="background:#f97316" onclick="theme('#ffffff','#111827','#f97316','#fb923c','#fff7ed')"></button>
+<button title="Purple" style="background:#a855f7" onclick="theme('#ffffff','#111827','#a855f7','#ec4899','#faf5ff')"></button>
+<button title="Navy" style="background:#0f172a" onclick="theme('#0f172a','#ffffff','#06b6d4','#2563eb','#1e293b')"></button>
+</div>
+</header>
+
+<div class="hero">
+<div class="avatar">A</div>
+<h1>Hi, I'm <span>Abu Saud</span> 👋</h1>
+<h2>Web Developer</h2>
+<p>I build beautiful, fast and modern websites for restaurants, clinics and businesses. Pick your favourite colour above and watch the whole website change!</p>
+<a class="btn" href="#projects">View My Work ↓</a>
+</div>
+
+<section>
+<h2>My <span>Skills</span></h2>
+<div class="skills">
+<div>🌐 HTML</div><div>🎨 CSS</div><div>⚡ JavaScript</div>
+<div>📱 Responsive Design</div><div>🐙 GitHub</div>
+</div>
+</section>
+
+<section id="projects">
+<h2>My <span>Projects</span></h2>
+<div class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800">
+<div><h3>🍋 Little Lemon Restaurant</h3>
+<p>A Mediterranean restaurant website with a full menu, testimonials, dark mode and table reservations.</p>
+<a href="https://abdoxx970-create.github.io/little-lemon/" target="_blank">Visit Website →</a></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=800">
+<div><h3>🦷 Al Ibtisama Dental Clinic</h3>
+<p>A dental clinic website with services, doctors and appointment booking.</p>
+<a href="https://github.com/abdoxx970-create" target="_blank">View on GitHub →</a></div>
+</div>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=800">
+<div><h3>💻 This Portfolio</h3>
+<p>My personal portfolio website with 5 colour themes that change the whole design instantly.</p>
+<a href="#">You are here 😎</a></div>
+</div>
+</div>
+</section>
+
+<section class="contact">
+<h2>Let's <span>Work Together</span></h2>
+<p>Do you need a website for your business?</p>
+<a class="btn" href="https://github.com/abdoxx970-create" target="_blank">Contact Me on GitHub</a>
+</section>
+
+<footer>© 2027 Abu Saud. Built with ❤️</footer>
+
+<script>
+function theme(bg,text,main,second,card){
+let r=document.documentElement.style;
+r.setProperty('--bg',bg);
+r.setProperty('--text',text);
+r.setProperty('--main',main);
+r.setProperty('--second',second);
+r.setProperty('--card',card);
+}
+</script>
+
+</body>
+</html>
